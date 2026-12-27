@@ -10,11 +10,11 @@ An obsidian-themed custom mechanical keyboard.
 
 ---
 
-> **Status: up next.** This project hasn't really started yet. The repo is set up and the design work comes next.
-
 ## What is it?
 
 Obsidian is a custom mechanical keyboard with an obsidian theme. I'm building it myself.
+
+It's a work in progress and hasn't really started yet. The repo is set up, the theme is picked, and the design work comes next. There's no design, parts list or build here yet.
 
 ## Where it's at
 
@@ -24,6 +24,18 @@ Obsidian is a custom mechanical keyboard with an obsidian theme. I'm building it
 | Design | Not started |
 | Parts list | Not started |
 | Build | Not started |
+
+## Project Structure
+
+```
+Obsidian/
+├── README.md
+└── LICENSE
+```
+
+## AI Usage
+
+<!-- TODO: one or two lines on how you used AI here -->
 
 ## License
 
