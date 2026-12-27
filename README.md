@@ -12,9 +12,9 @@ An obsidian-themed custom mechanical keyboard.
 
 ## What is it?
 
-Obsidian is a custom Mechanical Keyboard with an obsidian theme. I'm building it myself.
+Obsidian is a custom Mechanical Keyboard with an obsidian theme. I'm going to build it myself.
 
-It's a Work in Progress and hasn't really started yet. The repo is set up, the theme is picked, and the design work comes next. There's no design, parts list or build here yet.
+It hasn't really started yet. The repo is set up, the theme is picked, and the design work comes next. There's no design, parts list or build here yet.
 
 ## Where it's at
 
