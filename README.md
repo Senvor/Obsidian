@@ -4,7 +4,7 @@
 
 **A keyboard that looks like volcanic glass.**
 
-An obsidian-themed custom mechanical keyboard.
+An obsidian-themed custom Mechanical Keyboard.
 
 </div>
 
